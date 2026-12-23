@@ -5,8 +5,8 @@ go 1.27.1
 require (
 	github.com/blang/semver/v4 v4.0.0
 	github.com/giantswarm/microerror v0.4.1
-	github.com/onsi/ginkgo/v2 v2.40.1
-	github.com/onsi/gomega v1.47.3
+	github.com/onsi/ginkgo/v2 v2.40.2
+	github.com/onsi/gomega v1.47.4
 	go.uber.org/zap v1.28.0
 	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.38.0
